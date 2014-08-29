@@ -7,6 +7,7 @@ When you clone the repo you'll check out the .gitmodules configuration file. The
 To populate the submodules, run these two commands:
 
 `git submodule init`
+
 `git submodule update`
 
 That will set up the submodules and pull the files from their respective repositories. 
