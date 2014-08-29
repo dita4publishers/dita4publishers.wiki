@@ -21,7 +21,7 @@ To update the submodules to the latest versions, use the command:
 
 Each submodule is a separate git repository, so you can work in the submodule directory as long as you're careful.
 
-Before you start working, checkout the appropriate branch (e.g., master), do your work, commit it **and push it** to the remote repository.
+Before you start working, checkout the appropriate branch (e.g., master), do your work, commit it **and push it to the remote repository**.
 
 Then do the submodule update --remote --merge command to make the master project refer to this latest commit.
 
