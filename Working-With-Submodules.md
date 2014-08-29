@@ -2,17 +2,24 @@ The DITA For Publishers master project uses submodules for each of the individua
 
 This adds a little complexity to managing your local git repository.
 
-When you clone the repo you'll check out the .gitmodules configuration file and 
+When you clone the repo you'll check out the .gitmodules configuration file. The directories for the submodules will be there (e.g., toolkit_plugins/org.dita-community.common.xslt/) but the files won't be there.
 
-The submodules are not automatically updated when you update the main project: they are set at a specific commit.
+To populate the submodules, run these two commands:
+
+`git submodule init`
+`git submodule update`
+
+That will set up the submodules and pull the files from their respective repositories. 
+
+Note that when you first populate the submodules they are checked out to a specific commit, which means they're not on any branch. If you want to make changes to the files in the submodule, you must check out or create a branch first, so that you can manage your commits properly.
+
+The submodules are not automatically updated when you update the main project: they are set to a specific commit.
 
 To update the submodules to the latest versions, use the command:
 
 `git submodule update --remote --merge`
 
 Each submodule is a separate git repository, so you can work in the submodule directory as long as you're careful.
-
-When the module is first updated it will be on a disconnected HEAD (no associated branch). 
 
 Before you start working, checkout the appropriate branch (e.g., master), do your work, commit it **and push it** to the remote repository.
 
