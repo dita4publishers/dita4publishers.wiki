@@ -1,0 +1,1 @@
+DITA for Publishers activity <http://www.dita4publishers.org>
