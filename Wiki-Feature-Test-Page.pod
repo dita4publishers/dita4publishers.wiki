@@ -1,0 +1,3 @@
+=head1 This is a Pod page
+
+More test B<bold> I<italic> more text

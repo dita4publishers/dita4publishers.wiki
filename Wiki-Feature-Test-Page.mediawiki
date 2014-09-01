@@ -1,3 +1,0 @@
-== This is a MediaWiki page
-
-More test '''bold''' ''italic'' more text
