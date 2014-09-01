@@ -8,4 +8,4 @@ The general process for making git submodules is here: <http://stackoverflow.com
 
 See the project Web site for complete documentation <http://www.dita4publishers.org/dita4publishers>
 
-See <Working-With-Submodules> if you need to work with the project source code.
+See [[Working With Submodules]] if you need to work with the project source code.
