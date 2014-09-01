@@ -36,7 +36,7 @@ To work on a branch that doesn't include the submodules, such as the gh-pages br
 
 `git clone -b gh-pages http://...`
 
-##Removing or Changing the Repo For a Submodule
+### Removing or Changing the Repo For a Submodule
 
 If you want to remove a submodule completely or replace the current remote repo with a new one, you must run a few commands to get rid the original module.
 
