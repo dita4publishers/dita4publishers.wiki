@@ -1,3 +1,3 @@
-= This is a MediaWiki page
+== This is a MediaWiki page
 
 More test '''bold''' ''italic'' more text
