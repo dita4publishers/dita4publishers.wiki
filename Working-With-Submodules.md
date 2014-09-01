@@ -31,3 +31,25 @@ Once you do that, you can push the changes to the master project to the remote r
 Also, be careful when switching branches: you must re-update the submodules on the branch it's versions of the submodules are older than the branch you're switching from.
 
 See <http://stackoverflow.com/questions/5828324/update-git-submodule> for some submodule tips.
+
+To work on a branch that doesn't include the submodules, such as the gh-pages branch for the the dita4publishers project, create a new clone to work in and specify the branch with the -b parameter of the git clone command:
+
+`git clone -b gh-pages http://...`
+
+##Removing or Changing the Repo For a Submodule
+
+If you want to remove a submodule completely or replace the current remote repo with a new one, you must run a few commands to get rid the original module.
+
+See this StackOverflow entry: <http://stackoverflow.com/questions/1260748/how-do-i-remove-a-git-submodule>
+
+Here is the net:
+
+Remove config entries:
+git config -f .git/config --remove-section submodule.$submodulepath
+git config -f .gitmodules --remove-section submodule.$submodulepath
+Remove directory from index:
+git rm --cached $submodulepath
+Commit
+Delete unused files:
+rm -rf $submodulepath
+rm -rf .git/modules/$submodulepath
