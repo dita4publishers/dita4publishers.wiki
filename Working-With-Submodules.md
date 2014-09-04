@@ -45,14 +45,16 @@ See this StackOverflow entry: <http://stackoverflow.com/questions/1260748/how-do
 Here is the net:
 
 Remove config entries:
-git config -f .git/config --remove-section submodule.$submodulepath
-git config -f .gitmodules --remove-section submodule.$submodulepath
+    git config -f .git/config --remove-section submodule.$submodulepath
+    git config -f .gitmodules --remove-section submodule.$submodulepath
+ 
 Remove directory from index:
-git rm --cached $submodulepath
-Commit
+    git rm --cached $submodulepath
+    Commit
+
 Delete unused files:
-rm -rf $submodulepath
-rm -rf .git/modules/$submodulepath
+    rm -rf $submodulepath
+    rm -rf .git/modules/$submodulepath
 
 ### Applying Commands to All Submodules
 
@@ -68,11 +70,11 @@ To check out each submodule to the "master" branch, you would do
 
 Likewise, to push all committed submodules you would do:
 
-   git submodule foreach git push origin master
+    git submodule foreach git push origin master
 
 On OSX or Linux within a bash shell you can apply shell commands and processing using this basic format
 
-   cd toolkit_plugins
-   for i in *;do {some command} $i;done
+    cd toolkit_plugins
+    for i in *;do {some command} $i;done
 
 In the for loop the variable $i will be equal to the name of each directory under toolkit_plugins.
