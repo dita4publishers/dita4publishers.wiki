@@ -45,14 +45,17 @@ See this StackOverflow entry: <http://stackoverflow.com/questions/1260748/how-do
 Here is the net:
 
 Remove config entries:
+
     git config -f .git/config --remove-section submodule.$submodulepath
     git config -f .gitmodules --remove-section submodule.$submodulepath
  
 Remove directory from index:
+
     git rm --cached $submodulepath
     Commit
 
 Delete unused files:
+
     rm -rf $submodulepath
     rm -rf .git/modules/$submodulepath
 
