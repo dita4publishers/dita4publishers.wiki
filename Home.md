@@ -1,5 +1,19 @@
 This is the master project for DITA for Publishers project. It will eventually contain materials that apply to the project as a whole, with references to submodules managed as separate repositories, either here in the dita4publishers organization or elsewhere, such as the DITA Community organization or other projects.
 
+## Contributors
+
+The "master" branch reflects latest code under development. The "rc" branch reflects latest official "release candidate" releases. For each RC release there is also a corresponding branch. The rc-specific branches will be cleaned up once an official release is made.
+
+## Users
+
+The "master" branch is the latest code under development and may not always be completely regression tested. Use that code at your own risk.
+
+The "rc" branch and release-specific RC branches reflect tested release candidates. Please use those branches for code you plan to use in production.
+
+Note that each plugin is a separate git repository, defined as submodules to the main dita4publishser project (this project). If you are working from source you need to use the git commands for working with submodules to get those files. Or you can selectively use individual plugins in your environment.
+
+## Migration Status
+
 WEK: As of 29 Aug 2014 I am in the process of slowly migrating the toolkit plugins so that each plugin is its own project within the dita4publishers organization. These moved plugins are all named "org.dita4publishers.*".
 
 Because the original D4P repository is so large I am not trying to retain the original version history for the plugins when I move them. That history will continue to be available in various places, including the SourceForge git repo (and any clones of it).
