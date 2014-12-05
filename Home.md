@@ -3,7 +3,9 @@ This is the master project for DITA for Publishers project. It will eventually c
 ### The Plugins are Git Submodules
 
 Note that each plugin is a separate git repository, defined as submodules to the main dita4publishser project (this project). The easiest way to get this repository and all of the submodules is to clone this repository using git's `--recursive` flag: 
-`git clone https://github.com/dita4publishers/dita4publishers --recursive`
+
+    git clone https://github.com/dita4publishers/dita4publishers --recursive
+
 Or you can selectively use individual plugins in your environment.
 The general process for making git submodules is here: <http://stackoverflow.com/questions/359424/detach-subdirectory-into-separate-git-repository/17864475#17864475>
 
