@@ -2,7 +2,11 @@ The DITA For Publishers master project uses submodules for each of the individua
 
 This adds a little complexity to managing your local git repository.
 
-When you clone the repo you'll check out the .gitmodules configuration file. The directories for the submodules will be there (e.g., toolkit_plugins/org.dita-community.common.xslt/) but the files won't be there.
+The easiest way to get this repository and all of the submodules is to clone this repository using git's --recursive flag:
+
+`git clone https://github.com/dita4publishers/dita4publishers --recursive`
+
+If you choose not to use the `--recursive` option, the repo you'll check out has the .gitmodules configuration file in the root directory. The directories for the submodules will be created (e.g., toolkit_plugins/org.dita-community.common.xslt/ exists) but the files won't be there.
 
 To populate the submodules, run these two commands:
 
@@ -12,7 +16,9 @@ To populate the submodules, run these two commands:
 
 That will set up the submodules and pull the files from their respective repositories. 
 
-Note that when you first populate the submodules they are checked out to a specific commit, which means they're not on any branch. If you want to make changes to the files in the submodule, you must check out or create a branch first, so that you can manage your commits properly.
+Note that when you first populate the submodules, they are checked out to a specific commit, which means they're not on any branch. If you want to make changes to the files in the submodule, you must check out or create a branch first, so that you can manage your commits properly:
+
+`git checkout -b $branch-name`
 
 The submodules are not automatically updated when you update the main project: they are set to a specific commit.
 
