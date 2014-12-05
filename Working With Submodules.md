@@ -34,7 +34,7 @@ Then do the submodule update --remote --merge command to make the master project
 
 Once you do that, you can push the changes to the master project to the remote repository.
 
-Also, be careful when switching branches: you must re-update the submodules on the branch it's versions of the submodules are older than the branch you're switching from.
+Also, be careful when switching branches: you must re-update the submodules on the branch if its versions of the submodules are older than the branch you're switching from.
 
 See <http://stackoverflow.com/questions/5828324/update-git-submodule> for some submodule tips.
 
@@ -81,7 +81,7 @@ Likewise, to push all committed submodules you would do:
 
     git submodule foreach git push origin master
 
-On OSX or Linux within a bash shell you can apply shell commands and processing using this basic format
+On OSX or Linux within a bash shell or on Windows using the git command window, you can apply shell commands and processing using this basic format
 
     cd toolkit_plugins
     for i in *;do {some command} $i;done
