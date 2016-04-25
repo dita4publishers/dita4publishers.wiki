@@ -1,8 +1,8 @@
-This is the master project for DITA for Publishers project. It will eventually contain materials that apply to the project as a whole, with references to submodules managed as separate repositories, either here in the dita4publishers organization or elsewhere, such as the DITA Community organization or other projects.
+This is the master project for DITA for Publishers project. It contains materials that apply to the project as a whole, with references to submodules managed as separate repositories, either here in the dita4publishers organization or elsewhere, such as the DITA Community organization or other projects.
 
 ### The Plugins are Git Submodules
 
-Note that each plugin is a separate git repository, defined as submodules to the main dita4publishser project (this project). The easiest way to get this repository and all of the submodules is to clone this repository using git's `--recursive` flag: 
+Note that each plugin is a separate git repository, defined as submodules to the main dita4publisher project (this project). The easiest way to get this repository and all of the submodules is to clone this repository using git's `--recursive` flag: 
 
     git clone https://github.com/dita4publishers/dita4publishers --recursive
 
