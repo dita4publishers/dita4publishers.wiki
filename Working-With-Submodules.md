@@ -18,7 +18,7 @@ That will set up the submodules and pull the files from their respective reposit
 
 Note that when you first populate the submodules, they are checked out to a specific commit, which means they're not on any branch. If you want to make changes to the files in the submodule, you must check out or create a branch first, so that you can manage your commits properly:
 
-`git checkout -b $branch-name`
+`git checkout -b develop`
 
 The submodules are not automatically updated when you update the main project: they are set to a specific commit.
 
@@ -28,7 +28,7 @@ To update the submodules to the latest versions, use the command:
 
 Each submodule is a separate git repository, so you can work in the submodule directory as long as you're careful.
 
-Before you start working, checkout the appropriate branch (e.g., master), do your work, commit it **and push it to the remote repository**.
+Before you start working, checkout the appropriate branch (e.g., develop), do your work, commit it **and push it to the remote repository**.
 
 Then do the submodule update --remote --merge command to make the master project refer to this latest commit.
 
