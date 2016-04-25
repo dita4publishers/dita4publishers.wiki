@@ -18,16 +18,15 @@ NOTE: As of 21 Sept I am still working on getting proper release packaging in pl
 
 ### Contributors
 
-The "master" branch reflects latest code under development. The "rc" branch reflects latest official "release candidate" releases. For each RC release there is also a corresponding branch. The rc-specific branches will be cleaned up once an official release is made.
+The "develop" branch reflects latest code under development. All new development should be against the develop branch of the main dita4publishers project or a specific plugin. All the plugins should have the develop branch set as the default branch.
+
 
 ### Users
 
-The "master" branch is the latest code under development and may not always be completely regression tested. Use that code at your own risk.
+The "develop" branch is the latest code under development and may not always be completely regression tested. Use that code at your own risk.
 
-The "rc" branch and release-specific RC branches reflect tested release candidates. Please use those branches for code you plan to use in production.
+Each release is tagged with the release number.
 
 ### Migration Status
 
-WEK: As of 29 Aug 2014 I am in the process of slowly migrating the toolkit plugins so that each plugin is its own project within the dita4publishers organization. These moved plugins are all named "org.dita4publishers.*".
-
-Because the original D4P repository is so large I am not trying to retain the original version history for the plugins when I move them. That history will continue to be available in various places, including the SourceForge git repo (and any clones of it).
+Migration of plugins to submodules is complete.
